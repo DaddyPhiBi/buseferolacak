@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1a1a1a;
+    color: white;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #FFCC00;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: black;
+}
+
+main {
+    margin-top: 50px;
+}
+
+.instructions h2 {
+    font-size: 1.8rem;
+    color: #FFCC00;
+}
+
+.skin-selection {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.skin {
+    text-align: center;
+}
+
+.skin img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+button {
+    margin-top: 10px;
+    background-color: #FFCC00;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #FF5733;
+}
+
+.selected-skin {
+    margin-top: 50px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
